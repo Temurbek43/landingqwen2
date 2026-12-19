@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lotus 3D Model — Yuklab olish</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background:#0f172a; color:#e2e8f0; display:flex; min-height:100vh; align-items:center; justify-content:center; margin:0; }
+    .card { background:#1e293b; border-radius:16px; padding:40px 48px; text-align:center; max-width:480px; box-shadow:0 20px 60px rgba(0,0,0,.4); }
+    h1 { margin:0 0 8px; font-size:24px; }
+    p { color:#94a3b8; line-height:1.6; }
+    a.btn { display:inline-block; margin-top:20px; background:#22c55e; color:#052e16; font-weight:700; padding:14px 28px; border-radius:10px; text-decoration:none; font-size:18px; }
+    a.btn:hover { background:#4ade80; }
+    small { color:#64748b; display:block; margin-top:16px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🪷 Lotus 3D Modeli (STL)</h1>
+    <p>O'lcham: 132 × 132 × 38 mm<br/>3D printerda chop etishga tayyor, watertight geometriya.</p>
+    <a class="btn" href="/lotus.stl" download="lotus.stl">⬇ lotus.stl yuklab olish</a>
+    <small>Fayl hajmi: ~755 KB · Cura / PrusaSlicer / Bambu Studio da oching</small>
+  </div>
+  <script>
+    // Sahifa ochilganda avtomatik yuklab olishni boshlash
+    window.addEventListener("load", () => {
+      const a = document.createElement("a");
+      a.href = "/lotus.stl";
+      a.download = "lotus.stl";
+      a.click();
+    });
+  </script>
+</body>
+</html>
